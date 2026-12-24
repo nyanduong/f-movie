@@ -6,7 +6,8 @@ Bản hiện tại có một trang kiểm tra kết nối giữa React, Express 
 
 - Dùng Node.js 24 kèm npm. Kiểm tra bằng `node -v` và `npm -v`.
 - Để kiểm tra được cả MySQL, cần một MySQL Server đang chạy trên máy và tài khoản có quyền truy cập cơ sở dữ liệu của dự án.
-- Dành cổng `5173` cho Vite và `4000` cho Express. Cả hai chỉ lắng nghe trên `127.0.0.1`.
+- Vite mặc định chạy tại `http://localhost:5173`, Express tại `http://127.0.0.1:4000`. Nếu cổng đã bận, Vite báo lỗi và dừng.
+- Client chạy được mà không cần `client/.env`. Nếu muốn đổi địa chỉ hoặc cổng, sao chép [client/.env.example](client/.env.example) thành `client/.env`, chỉnh `DEV_HOST` hoặc `DEV_PORT` (1–65535) rồi khởi động lại Vite.
 
 ## 2. Cài thư viện lần đầu
 
@@ -66,7 +67,7 @@ cd server
 npm run dev
 ```
 
-Mở [trang kiểm tra kết nối](http://127.0.0.1:5173/). Vite chuyển các yêu cầu `/api` tới Express. Trang tự kiểm tra khi mở. Bấm **Kiểm tra lại** để gửi lại cả hai yêu cầu.
+Mở [trang kiểm tra kết nối](http://localhost:5173/). Vite chuyển các yêu cầu `/api` tới Express. Trang tự kiểm tra khi mở. Bấm **Kiểm tra lại** để gửi lại cả hai yêu cầu.
 
 ## 6. Đọc kết quả
 
