@@ -1,0 +1,6 @@
+{
+  "private": true,
+  "scripts": {
+    "db:setup": "npm --prefix server run db:setup"
+  }
+}

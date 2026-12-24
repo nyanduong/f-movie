@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #4944c8;
+}
+
+@layer base {
+  body {
+    font-family: system-ui, sans-serif;
+    color: #192136;
+    background: #f5f6fa;
+  }
+}
